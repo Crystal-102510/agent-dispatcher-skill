@@ -23,6 +23,10 @@ flowchart LR
     E -- 是 / Yes --> G[标记完成并简报 / Done + summary]
 ```
 
+![台账示例：3 个子 agent 并行调研，第 4 个任务排队等前置验收（来自虚构演练）](docs/ledger-example.png)
+
+> 截图来自 [虚构演练](examples/competitor-research.md) 的台账一步，人物和产品都是编的。项目介绍见 [作品集项目页](https://jiangyunjia.pages.dev/projects/agent-dispatcher/)。
+
 **开始用 / Try it**：在目标项目打开 Claude Code，输入 / Open Claude Code in your project and enter:
 
 ```text
